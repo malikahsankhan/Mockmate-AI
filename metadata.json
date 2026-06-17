@@ -1,0 +1,6 @@
+{
+  "name": "Taskmnsii",
+  "description": "AI-powered Technical Interview Simulator with role-specific tracks, difficulty levels, voice speech-to-text input, voice speechSynthesis output, and detailed score breakdown feedback.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
